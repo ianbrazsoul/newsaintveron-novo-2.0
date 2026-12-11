@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agendar | VÉRA PET HOUSE</title>
+<meta name="claude:search" content="Site institucional de demonstração de um pet shop fictício chamado VÉRA PET HOUSE, com cinco páginas: início, serviços, boutique, sobre e agendar. Dá para escolher um plano de banho ou tosa, montar uma sacola na boutique e agendar pelo WhatsApp. Visual que mistura elegância e alegria, com tipografia serifada, cores suaves e vivas, fotos de cães e transições de página animadas. Também pode ser chamado de pet shop ou banho e tosa.">
+<meta name="description" content="Conte sobre o seu pet, escolha o serviço e a data de preferência. A conversa continua no WhatsApp.">
+<meta name="theme-color" content="#FFC700">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23FFC700'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' font-family='Impact,sans-serif' fill='%231D1B3A'%3EV%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Agendar | VÉRA PET HOUSE">
+<meta property="og:description" content="Conte sobre o seu pet, escolha o serviço e a data de preferência. A conversa continua no WhatsApp.">
+<meta property="og:image" content="img/pug.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>addEventListener('unhandledrejection',function(e){var r=e.reason;if(r&&r.name==='InvalidStateError'&&/ViewTransition|Transition was aborted/.test(r.message||'')){e.preventDefault()}});['pageswap','pagereveal'].forEach(function(n){addEventListener(n,function(e){var t=e.viewTransition;if(t){['ready','finished','updateCallbackDone'].forEach(function(k){t[k]&&t[k].catch(function(){})})}})});if(!('CSSViewTransitionRule' in window)){document.documentElement.classList.add('js-trans');try{if(sessionStorage.getItem('veramix-t')){document.documentElement.classList.add('arriving')}}catch(e){}}</script>
+<link rel="preload" href="fonts/Melodrama-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="cart.js" defer></script>
+</head>
+<body data-page="agendar">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="VÉRA Pet House, início">VÉRA<i>.</i><small>Pet House</small></a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="sobre.html">Sobre</a>
+      <a class="btn btn-sm" href="agendar.html">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="phead" aria-labelledby="t-page">
+    <div class="wrap">
+      <h1 class="d" id="t-page"><span class="sr-only">Seu melhor amigo merece esse cuidado.</span><span aria-hidden="true"><span data-split="letters">Bora</span> <span class="mk o"><span data-split="letters">agendar?</span></span></span></h1>
+      <p class="lede rv">Conte um pouco sobre o seu pet e o atendimento que procura. A conversa continua no WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="Agendamento">
+    <div class="wrap agrid">
+      <form class="form rv" id="bk" novalidate aria-label="Solicitação de atendimento">
+        <label>Seu nome<input name="tutor" required autocomplete="name" maxlength="80" placeholder="Como podemos chamar você?"></label>
+        <div class="frow"><label>Nome do pet<input name="pet" required maxlength="60"></label><label>Tipo de pet<select name="tipo" required><option value="">Selecione</option><option>Cão</option><option>Gato</option><option>Outro</option></select></label></div>
+        <div class="frow"><label>Porte<select name="porte" required><option value="">Selecione</option><option>Pequeno</option><option>Médio</option><option>Grande</option><option>Gigante</option><option>Não sei informar</option></select></label><label>Raça<input name="raca" maxlength="60" placeholder="Se souber"></label></div>
+        <label>Pelagem<select name="pelagem" required><option value="">Selecione</option><option>Curta</option><option>Média</option><option>Longa</option><option>Dupla / densa</option><option>Cacheada / crespa</option><option>Sem pelos</option><option>Não sei informar</option></select></label>
+        <label>Serviço desejado<select name="servico" id="sv" required><option value="">Escolha um serviço</option><option>Banho essencial</option><option>Banho completo</option><option>Banho + tosa</option><option>Tosa com carinho</option><option>Experiência spa</option><option>Quero conversar</option></select></label>
+        <div class="frow"><label>Data de preferência<input name="data" type="date" required></label><label>Período<select name="horario" required><option value="">Selecione</option><option>Manhã</option><option>Início da tarde</option><option>Final da tarde</option><option>Flexível</option></select></label></div>
+        <label>Observações<textarea name="obs" rows="3" maxlength="500" placeholder="Sensibilidades, comportamento, cuidados necessários (opcional)"></textarea></label>
+        <p class="note" style="margin:0">Data e período são preferências, não uma confirmação. A equipe confirma disponibilidade e valores.</p>
+        <button class="btn btn-b" type="submit">Enviar pelo WhatsApp</button>
+        <p class="ok" role="status" id="okb">Pronto! Abrimos o WhatsApp com a sua solicitação. Se nada abriu, o número ainda é de demonstração.</p>
+      </form>
+      <div class="info">
+        <div class="box rv" data-hours='{"0":[10,16],"1":[9,19],"2":[9,19],"3":[9,19],"4":[9,19],"5":[9,19],"6":[9,17]}'>
+          <h3>Venha nos visitar</h3>
+          <p class="status" aria-live="polite"></p>
+          <p>[Rua Exemplo, 100 · Centro]</p>
+          <p>[Seg a Sex 9h–19h · Sáb 9h–17h · Dom 10h–16h]</p>
+          <a class="btn btn-y btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Exemplo+100+Centro" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+        <div class="box rv"><h3>Outros caminhos</h3><p>WhatsApp: [(00) 00000-0000]</p><p>E-mail: [ola@verapethouse.com.br]</p><p>Instagram: <a href="#">@verapethouse</a></p></div>
+      </div>
+    </div>
+  </section>
+<script>(function(){var f=document.getElementById('bk'),sv=document.getElementById('sv'),ok=document.getElementById('okb');try{var q=new URLSearchParams(location.search).get('s');if(q){[].forEach.call(sv.options,function(o){if(o.text===q)sv.value=o.text})}}catch(e){}
+var d=f.querySelector('[name=data]');var t=new Date();d.min=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+f.addEventListener('submit',function(e){e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}var g=function(n){return f.querySelector('[name='+n+']').value.trim()};var dt=g('data').split('-').reverse().join('/');
+var L=['Olá! Quero agendar na VÉRA PET HOUSE:','','Tutor: '+g('tutor'),'Pet: '+g('pet')+' ('+g('tipo')+', porte '+g('porte').toLowerCase()+(g('raca')?', '+g('raca'):'')+')','Pelagem: '+g('pelagem'),'Serviço: '+g('servico'),'Preferência: '+dt+' · '+g('horario')];if(g('obs'))L.push('Obs: '+g('obs'));
+var a=document.createElement('a');a.href='https://wa.me/5500000000000?text='+encodeURIComponent(L.join('\n'));a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();ok.classList.add('show')})})();</script>
+  <a class="next" href="index.html">
+    <span class="wrap next-in"><small>De volta ao começo</small><span class="d">Voltar ao início <i>→</i></span></span>
+  </a>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="until-s">O cuidado está nos detalhes. Eles merecem cada um deles.</p>
+    <div class="foot">
+      <div><strong>Contato</strong><br>[ola@verapethouse.com.br]<br>[(00) 00000-0000]</div>
+      <div><strong>Siga</strong><br><a href="#">Instagram</a><br><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div><strong>Navegue</strong><br><a href="index.html">Início</a><br><a href="servicos.html">Serviços</a><br><a href="boutique.html">Boutique</a><br><a href="sobre.html">Sobre</a><br><a href="agendar.html">Agendar</a></div>
+    </div>
+    <div class="mark" aria-hidden="true"><span>V</span><span>É</span><span>R</span><span>A</span></div>
+    <small>© 2026 VÉRA PET HOUSE · Marca fictícia para portfólio · Canais, endereço, horários, serviços, produtos e preços são demonstrativos.</small>
+  </div>
+</footer>
+<div class="order"><a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+<script src="../_demo-badge.js"></script>
+</body>
+</html>

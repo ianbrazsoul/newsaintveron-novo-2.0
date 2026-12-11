@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato — POLO Sorveteria</title>
+<meta name="claude:search" content="Site institucional de demonstração de uma sorveteria artesanal fictícia chamada POLO, com cinco páginas: início, sobre, cardápio, unidades e contato. Dá para montar um pedido no cardápio e enviá-lo pelo WhatsApp. Visual brutalista em preto, rosa, menta e amarelo, com vídeos, transições de página e animações. Também pode ser chamado de site de sorveteria ou gelateria.">
+<meta name="description" content="Fale com a POLO: pedidos, encomendas de potes, eventos e dúvidas.">
+<meta name="theme-color" content="#0F0D0E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF4F8B'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' font-family='Impact,sans-serif' fill='%230F0D0E'%3EP%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Contato — POLO Sorveteria">
+<meta property="og:description" content="Fale com a POLO: pedidos, encomendas de potes, eventos e dúvidas.">
+<meta property="og:image" content="media/gelato.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>addEventListener('unhandledrejection',function(e){var r=e.reason;if(r&&r.name==='InvalidStateError'&&/ViewTransition|Transition was aborted/.test(r.message||'')){e.preventDefault()}});['pageswap','pagereveal'].forEach(function(n){addEventListener(n,function(e){var t=e.viewTransition;if(t){['ready','finished','updateCallbackDone'].forEach(function(k){t[k]&&t[k].catch(function(){})})}})});if(!('CSSViewTransitionRule' in window)){document.documentElement.classList.add('js-trans');try{if(sessionStorage.getItem('polo-t')){document.documentElement.classList.add('arriving')}}catch(e){}}</script>
+<link rel="preload" href="fonts/Anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="cart.js" defer></script>
+</head>
+<body data-page="contato" class="inner">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="POLO, início">POLO<i>.</i></a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="unidades.html">Unidades</a>
+      <a href="contato.html" aria-current="page">Contato</a>
+      <a class="btn btn-sm" href="cardapio.html">Ver cardápio</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="phead" aria-labelledby="t-page">
+    <div class="wrap">
+      <p class="label" id="t-label">Contato</p>
+      <h1 class="d" id="t-page"><span class="sr-only">Vamos conversar?</span><span class="ln"><span data-split="letters">Vamos</span></span><span class="it ln2" aria-hidden="true"><span data-split="words">conversar?</span></span></h1>
+      <p class="lead rv">Pedidos, encomenda de potes, eventos ou só um oi. A gente responde rápido.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="Fale com a POLO">
+    <div class="wrap cgrid">
+      <form class="cform rv" data-form novalidate aria-label="Formulário de contato">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>WhatsApp<input name="tel" type="tel" required autocomplete="tel" placeholder="(00) 00000-0000"></label>
+        <label>Assunto
+          <select name="assunto"><option>Pedido</option><option>Encomenda de potes</option><option>Evento</option><option>Outro</option></select>
+        </label>
+        <label>Mensagem<textarea name="msg" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Enviar mensagem</button>
+        <p class="ok" role="status">Recebido! Esta é uma demonstração, nenhuma mensagem foi enviada.</p>
+      </form>
+      <div class="cside rv">
+        <h2 class="d">Outros<br><span class="it">caminhos.</span></h2>
+        <ul class="vals">
+          <li><span>WhatsApp<br><a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20POLO" target="_blank" rel="noopener">[(00) 00000-0000]</a></span></li>
+          <li><span>E-mail<br>[ola@polosorveteria.com.br]</span></li>
+          <li><span>Instagram<br><a href="#">@polosorveteria</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec faq" aria-labelledby="t-faq">
+    <div class="wrap">
+      <p class="label rv" id="t-faq">Dúvidas</p>
+      <div class="fl rv">
+        <details><summary>Vocês têm opções veganas?</summary><p>Sim. Os sorvetes de frutas são sem leite. Veja o filtro no cardápio.</p></details>
+        <details><summary>Dá para encomendar potes para levar?</summary><p>Dá. O pote de 500 ml leva até dois sabores. Peça no balcão ou pelo WhatsApp.</p></details>
+        <details><summary>Fazem eventos e festas?</summary><p>Conversamos caso a caso. Mande uma mensagem com data e número de pessoas.</p></details>
+        <details><summary>Aceitam cartão e Pix?</summary><p>Resposta demonstrativa: os meios de pagamento aceitos serão informados aqui.</p></details>
+      </div>
+    </div>
+  </section>
+  <a class="next" href="index.html">
+    <span class="wrap next-in"><small>De volta ao começo</small><span class="d">Voltar ao início <i class="it">→</i></span></span>
+  </a>
+</main>
+
+<footer id="contato-rodape">
+  <div class="wrap">
+    <p class="until-s">Até logo. <span class="it">traga fome.</span></p>
+    <div class="foot">
+      <div><strong>Contato</strong><br>[ola@polosorveteria.com.br]<br>[(00) 00000-0000]</div>
+      <div><strong>Siga</strong><br><a href="#">Instagram</a><br><a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20POLO" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div><strong>Navegue</strong><br><a href="index.html">Início</a><br><a href="sobre.html">Sobre</a><br><a href="cardapio.html">Cardápio</a><br><a href="unidades.html">Unidades</a><br><a href="contato.html">Contato</a></div>
+    </div>
+    <div class="mark" aria-hidden="true"><span>P</span><span>O</span><span>L</span><span>O</span><span class="dot">.</span></div>
+    <small>© 2026 POLO Sorveteria · Marca fictícia para portfólio · Endereços, horários, contatos e preços são demonstrativos.</small>
+  </div>
+</footer>
+<div class="order"><a class="btn" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20POLO" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script src="../_demo-badge.js"></script>
+</body>
+</html>

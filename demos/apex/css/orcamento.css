@@ -1,0 +1,15 @@
+/* APEX V19 — Orçamento */
+.subpage-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 82% 25%,rgba(0,153,255,.15),transparent 35%),#05080d}
+.budget-hero{padding:100px 0 58px}
+.subpage-hero-inner{position:relative}
+.subpage-overline,.contact-overline{margin:48px 0 18px;color:#a6b0bb;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.subpage-hero h1,.contact-hero h1{margin:0;font:650 clamp(54px,8vw,104px)/.98 Panchang,sans-serif;letter-spacing:-.075em}
+.subpage-hero h1 span,.contact-hero h1 span{color:#0099ff}
+.subpage-hero-inner>p:not(.subpage-overline){max-width:540px;margin:27px 0 55px;color:#a6b0bb;font-size:15px;line-height:1.9}
+.subpage-meta{display:flex;justify-content:space-between;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);color:#748392;font-size:9px;letter-spacing:.16em}
+.quote-page .quote{padding-top:70px}
+.budget-footnote{padding:25px 0 65px;background:#05080d}
+.budget-footnote .shell{padding:20px 22px;border-left:2px solid #0099ff;background:linear-gradient(90deg,rgba(0,153,255,.07),transparent)}
+.budget-footnote span{color:#75c6ff;font-size:9px;letter-spacing:.17em;font-weight:700}
+.budget-footnote p{max-width:800px;margin:9px 0 0;color:#8e9ba8;font-size:11px;line-height:1.8}
+@media(max-width:600px){.budget-hero{padding:76px 0 42px}.subpage-hero h1{font-size:clamp(48px,11vw,70px)}.subpage-hero-inner>p:not(.subpage-overline){font-size:13px;margin-bottom:38px}.subpage-meta{font-size:7px}.quote-page .quote{padding-top:45px}}
