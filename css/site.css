@@ -26,6 +26,8 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+/* o carrossel avanca 36px para fora de cada lado (sombra dos cards); no celular isso alargava a pagina e ela "sambava" para o lado. Corta o excesso na raiz. */
+html,main{overflow-x:clip}
 body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
